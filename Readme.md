@@ -87,6 +87,7 @@ A powerful **Retrieval-Augmented Generation (RAG)** system that enables intellig
     ↓
 ✅ Formatted Answer
 ```
+<img width="1631" height="823" alt="Screenshot 2025-08-01 123933" src="https://github.com/user-attachments/assets/cfc4e1d3-2163-4c6b-8dc8-b67d88508513" />
 
 
 ### Models \& Technologies Used
